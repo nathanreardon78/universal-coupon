@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coupon Popup Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Demo Website</h1>
+    </header>
+    <main>
+      <p>
+        This is a demonstration page showing how the coupon popup can be
+        embedded. After a couple of seconds, a modal will appear asking for
+        the visitor's email address in exchange for a 10% discount code.
+      </p>
+    </main>
+    <!-- The popup script includes itself via data attributes specifying the site and optional colours. -->
+    <script
+      src="popup.js"
+      data-site="demo-site.com"
+      data-color="#007bff"
+      data-theme="light"
+    ></script>
+  </body>
+</html>
